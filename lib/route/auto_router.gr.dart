@@ -1,28 +1,110 @@
+// dart format width=80
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// Run `dart run build_runner build` after changing route annotations.
+
+// **************************************************************************
+// AutoRouterGenerator
+// **************************************************************************
+
+// ignore_for_file: type=lint
+// coverage:ignore-file
 
 part of 'auto_router.dart';
 
-/// generated route for [MainPage]
-class MainRoute extends PageRouteInfo<void> {
-  const MainRoute({List<PageRouteInfo>? children})
-      : super(MainRoute.name, initialChildren: children);
+/// generated route for
+/// [EditProfilePage]
+class EditProfileRoute extends PageRouteInfo<EditProfileRouteArgs> {
+  EditProfileRoute({
+    Key? key,
+    required String username,
+    required String email,
+    required String phone,
+    required String password,
+    List<PageRouteInfo>? children,
+  }) : super(
+         EditProfileRoute.name,
+         args: EditProfileRouteArgs(
+           key: key,
+           username: username,
+           email: email,
+           phone: phone,
+           password: password,
+         ),
+         initialChildren: children,
+       );
 
-  static const String name = 'MainRoute';
+  static const String name = 'EditProfileRoute';
+
   static PageInfo page = PageInfo(
     name,
-    builder: (data) => const MainPage(),
+    builder: (data) {
+      final args = data.argsAs<EditProfileRouteArgs>();
+      return EditProfilePage(
+        key: args.key,
+        username: args.username,
+        email: args.email,
+        phone: args.phone,
+        password: args.password,
+      );
+    },
   );
 }
 
-/// generated route for [DetailPage]
-class DetailRoute extends PageRouteInfo<void> {
-  const DetailRoute({List<PageRouteInfo>? children})
-      : super(DetailRoute.name, initialChildren: children);
+class EditProfileRouteArgs {
+  const EditProfileRouteArgs({
+    this.key,
+    required this.username,
+    required this.email,
+    required this.phone,
+    required this.password,
+  });
 
-  static const String name = 'DetailRoute';
+  final Key? key;
+
+  final String username;
+
+  final String email;
+
+  final String phone;
+
+  final String password;
+
+  @override
+  String toString() {
+    return 'EditProfileRouteArgs{key: $key, username: $username, email: $email, phone: $phone, password: $password}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! EditProfileRouteArgs) return false;
+    return key == other.key &&
+        username == other.username &&
+        email == other.email &&
+        phone == other.phone &&
+        password == other.password;
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^
+      username.hashCode ^
+      email.hashCode ^
+      phone.hashCode ^
+      password.hashCode;
+}
+
+/// generated route for
+/// [ProfilePage]
+class ProfileRoute extends PageRouteInfo<void> {
+  const ProfileRoute({List<PageRouteInfo>? children})
+    : super(ProfileRoute.name, initialChildren: children);
+
+  static const String name = 'ProfileRoute';
+
   static PageInfo page = PageInfo(
     name,
-    builder: (data) => const DetailPage(),
+    builder: (data) {
+      return const ProfilePage();
+    },
   );
 }

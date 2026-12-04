@@ -2,18 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:lessons3month/route/auto_router.dart';
 
 void main() {
-  runApp(const NotesApp());
+  runApp(const ProfileApp());
 }
 
-class NotesApp extends StatelessWidget {
-  const NotesApp({super.key});
+class ProfileApp extends StatelessWidget {
+  const ProfileApp({super.key});
 
   static final _appRouter = AutoRouter();
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-      title: 'Мои заметки',
+      title: 'Профиль',
       theme: ThemeData(colorSchemeSeed: Colors.indigo, useMaterial3: true),
       routerConfig: _appRouter.config(),
     );

@@ -1,6 +1,7 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:lessons3month/pages/detail/detail_page.dart';
-import 'package:lessons3month/pages/main/main_page.dart';
+import 'package:flutter/material.dart';
+import 'package:lessons3month/profile/edit_profile_page.dart';
+import 'package:lessons3month/profile/profile_page.dart';
 
 part 'auto_router.gr.dart';
 
@@ -8,7 +9,7 @@ part 'auto_router.gr.dart';
 class AutoRouter extends RootStackRouter {
   @override
   List<AutoRoute> get routes => [
-        AutoRoute(page: MainRoute.page, initial: true),
-        AutoRoute(page: DetailRoute.page),
+        AutoRoute(page: ProfileRoute.page, initial: true),
+        AutoRoute(page: EditProfileRoute.page),
       ];
 }
